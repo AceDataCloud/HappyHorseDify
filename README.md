@@ -6,7 +6,13 @@ Generate HappyHorse videos and use supported models for image input and referenc
 
 ## 1. Install
 
-Install [HappyHorse](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse) from Dify Marketplace. For a local install, download the `.difypkg` from [GitHub Releases](https://github.com/AceDataCloud/HappyHorseDify/releases/latest) and choose **Plugins → Install Plugins → Local Package** if your workspace supports local packages. In the Marketplace version, search for publisher `acedatacloud` and plugin ID `happyhorse`.
+### Install from Dify Marketplace
+
+Open [HappyHorse](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse) in Dify Marketplace, select **Install**, and choose your workspace. In the plugin list, look for publisher `acedatacloud` and plugin ID `happyhorse`.
+
+### Install a local package
+
+If your workspace allows local packages, download the `.difypkg` from [GitHub Releases](https://github.com/AceDataCloud/HappyHorseDify/releases/latest). In Dify, choose **Plugins → Install Plugins → Local Package** and upload the file.
 
 The plugin needs outbound HTTPS access to `api.acedata.cloud`.
 
