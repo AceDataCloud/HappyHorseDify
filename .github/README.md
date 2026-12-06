@@ -4,7 +4,9 @@
 
 Generate HappyHorse videos and use supported models for image input and reference-based editing. **HappyHorse** is the independently installable Ace integration, not an official HappyHorse account or endorsement.
 
-[Simplified Chinese](README_zh_Hans.md) · [Service and pricing](https://platform.acedata.cloud/services/9cd79226-f638-4979-9573-212328a65a31?utm_source=github&utm_medium=referral&utm_campaign=evergreen) · [Download workflow](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/main/docs/quickstart.dify.yml)
+[Simplified Chinese](README_zh_Hans.md) · [Service and pricing](https://platform.acedata.cloud/services/9cd79226-f638-4979-9573-212328a65a31?utm_source=github&utm_medium=referral&utm_campaign=evergreen)
+
+> **Generate your first video.** Install the plugin and configure your Ace API key. [Import the example workflow](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/v0.1.3/docs/quickstart.dify.yml) in Studio, select your credential, and choose **Test Run**. Open the video link in `media_urls`. If the task is pending, look up the original `task_id`.
 
 ## 1. Install
 
@@ -122,8 +124,6 @@ Actual run example; your task ID and media URL will differ.
 | HTTP 429 | Wait, reduce concurrency and check service limits; do not enable automatic paid retries. |
 | Timeout / 5xx / failed task | Inspect the original task or request history before resubmitting. Contact support with task/trace ID, never your key. |
 | Media link will not load | Check the task is terminal and the returned link is accessible from the Dify server/browser. |
-
-[Download the ready-to-import workflow](https://github.com/AceDataCloud/HappyHorseDify/raw/refs/heads/main/docs/quickstart.dify.yml). Import it in Studio, then configure your own key; the file contains no credentials.
 
 ## Privacy, cost and support
 
