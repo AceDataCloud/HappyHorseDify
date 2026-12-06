@@ -4,7 +4,7 @@ app:
   icon_background: null
   icon_type: emoji
   mode: workflow
-  name: Happy Horse Step-by-step Tutorial
+  name: HappyHorse Workflow
   use_icon_as_answer_icon: false
 dependencies: []
 kind: app
