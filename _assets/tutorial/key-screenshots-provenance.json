@@ -11,11 +11,6 @@
   },
   "files": [
     {
-      "file": "create-api-key-en.png",
-      "sha256": "977c06780b36ca33f2fb3ba546e2594efe5895400e4cb58d842eb564c3bb09da",
-      "bytes": 25251
-    },
-    {
       "file": "get-api-key-en.png",
       "sha256": "b63787f2bd15af82fef9ab61c99e11c454355ac86e91f7f94559386b795069b7",
       "bytes": 33708
