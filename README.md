@@ -1,16 +1,14 @@
-# HappyHorse for Dify: step-by-step guide
-
-> **Version note:** This guide uses the current source package's display name. Older Marketplace versions and historical screenshots may show an earlier name. Check the publisher `acedatacloud` when installing.
+# HappyHorse for Dify
 
 **HappyHorse** is the independently installable Ace integration, not an official HappyHorse account or endorsement. The plugin is free; service requests follow your Ace account permissions and current pricing.
 
-Generate a short video and retrieve its completed file. This guide takes you from your first API key to the result in a Dify Workflow. Screenshots use Dify CE 1.17.1 in English; later versions may move the same controls.
+Generate a short video and retrieve its completed file.
 
 [Read in Simplified Chinese](https://github.com/AceDataCloud/HappyHorseDify/blob/main/readme/README_zh_Hans.md) · [API and pricing](https://platform.acedata.cloud/models?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
 
-## 1. Install the correct plugin
+## 1. Install
 
-Open [HappyHorse by acedatacloud](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse) in Dify Marketplace. Check the author is **acedatacloud**, choose **Install**, and select your Dify workspace. In your Dify workspace, open **Integrations → Tools → Tool Plugin** and select **HappyHorse**. Its card should say **From Marketplace**.
+Open [HappyHorse](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse) in Dify Marketplace, choose **Install**, and select your workspace. In Dify, open **Integrations → Tools → Tool Plugin → HappyHorse**.
 
 If your Dify server cannot open Marketplace, ask its administrator to enable outbound access and plugin installation. The plugin needs HTTPS to `api.acedata.cloud`.
 
@@ -19,7 +17,7 @@ If your Dify server cannot open Marketplace, ask its administrator to enable out
 ## 2. Get an API key with the correct access
 
 1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen).
-2. Find **General application**. Its API key can access multiple services your account is entitled to use. A service-specific key is limited to that service. For this tutorial, check **Happy Horse** access and current pricing/balance before generating.
+2. Find **General application**. Its API key can access multiple services your account is entitled to use. A service-specific key is limited to that service. For this tutorial, check **HappyHorse** access and current pricing/balance before generating.
 3. If the **General application** card shows no key, select **Create API Key** first. Then click the copy icon marked **1** below to reuse the selected key. To create a separate Dify key, click **Manage Keys** marked **2**, then **Create**.
 
 ![Copy an existing API key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/get-api-key-en.png)
@@ -30,7 +28,7 @@ If your Dify server cannot open Marketplace, ask its administrator to enable out
 
 Copy only the token string. Do not add `Bearer `, quotation marks, or the screenshot's redacted characters. A platform management token (for example, a `platform-...` token) is not the generation API key this plugin expects. Confirm service access and a sufficient balance before the first run.
 
-## 3. Authorize Happy Horse in Dify
+## 3. Authorize HappyHorse in Dify
 
 1. Open **Integrations → Tools → Tool Plugin → HappyHorse**.
 2. Click **API Key Authorization Configuration**. If an authorization already exists, click **1 Authorization** first, then the configuration button.
