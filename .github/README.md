@@ -32,8 +32,6 @@ The plugin needs outbound HTTPS access to `api.acedata.cloud`.
 
 4. For a separate key created through **Manage Keys**, give it a name, such as `Dify`. Set expiration and usage/API restrictions only as needed, then click **Create**. Return to the key list or application card and copy the key. If **Allowed APIs** is enabled, include both the generation and task-query APIs used here: `/happyhorse/tasks`, `/happyhorse/videos`.
 
-![Create an optional separate key](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/create-api-key-en.png)
-
 Copy only the token string. Do not add `Bearer `, quotation marks, or the screenshot's redacted characters. A platform management token (for example, a `platform-...` token) is not the generation API key this plugin expects. Confirm service access and a sufficient balance before the first run.
 
 ## 3. Authorize HappyHorse in Dify

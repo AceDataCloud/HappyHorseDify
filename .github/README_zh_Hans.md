@@ -32,8 +32,6 @@
 
 4. 为单独创建的 Key 填名称，例如 `Dify`，按需设置用量、过期时间和 API 限制，点击 **创建**，再从列表或应用页复制 Key。如果启用了 **Allowed APIs / 允许的 API**，应同时包含本例所需的生成和任务查询接口：`/happyhorse/tasks`, `/happyhorse/videos`。
 
-![创建独立的Dify凭据](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/create-api-key-en.png)
-
 Dify 只粘贴复制出的 Token 字符串，不加 `Bearer `、引号或截图中的遮挡字符。不要用 `platform-...` 一类平台管理 Token 代替调用服务的 API Key。首次运行前确认服务权限和余额。
 
 ## 3. 在 Dify 中保存凭据
