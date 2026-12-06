@@ -1,16 +1,16 @@
-# Happy Horse Dify 插件：手把手教程
+# HappyHorse Dify 插件：手把手教程
+
+> **版本提示：**以下是当前源码包的显示名。已发布的旧市场版及历史截图可能仍显示旧名称；安装时请核对作者 `acedatacloud`。
 
 **HappyHorse** 是可独立安装的 Ace 服务集成，不代表 HappyHorse 官方账号或背书。插件免费，实际请求按 Ace 账号权限和当前价格计费。
 
-**0.0.4 版本说明：**安装此版本后可看到明确的提供方标题、市场分类和界面内 Applications 获取 Key 链接。请核对工作区版本及[市场入口](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse)；市场或已安装旧包可能仍显示此前标题。保留的截图是真实历史界面，不是本次元数据更新的新截图。
-
 生成一段短视频并取得完成后的文件。从获取 Key 开始，按下面步骤在 Dify 中看到第一次结果。截图来自 Dify CE 1.17.1 英文界面；新版本可能调整菜单位置。
 
-[English](https://github.com/AceDataCloud/HappyHorseDify/blob/main/README.md) · [当前模型和价格](https://platform.acedata.cloud/models?utm_source=dify&utm_medium=referral&utm_campaign=evergreen&utm_content=happyhorsedify_readme_pricing)
+[English](https://github.com/AceDataCloud/HappyHorseDify/blob/main/README.md) · [当前模型和价格](https://platform.acedata.cloud/models?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
 
 ## 1. 安装正确的插件
 
-打开 [Happy Horse 官方市场页](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse)，确认作者是 **acedatacloud**，点击 **Install（安装）**并选择你的 Dify 工作区。回到 Dify，进入 **Integrations（集成）→ Tools（工具）→ Tool Plugin（工具插件）**，找到 **Happy Horse**，卡片应显示 **From Marketplace**。
+打开 [HappyHorse 官方市场页](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse)，确认作者是 **acedatacloud**，点击 **Install（安装）**并选择你的 Dify 工作区。回到 Dify，进入 **Integrations（集成）→ Tools（工具）→ Tool Plugin（工具插件）**，找到 **HappyHorse**，卡片应显示 **From Marketplace**。
 
 如果无法访问市场，请让 Dify 管理员检查安装权限和网络；插件需要能通过 HTTPS 连接 `api.acedata.cloud`。
 
@@ -18,7 +18,7 @@
 
 ## 2. 获取能调用该服务的 API Key
 
-1. 登录 [Ace Data Cloud → 我的应用](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen&utm_content=happyhorsedify_readme_api_key)。
+1. 登录 [Ace Data Cloud → 我的应用](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)。
 2. 找到 **通用应用**。通用应用 Key 可用于账号有权使用的多个服务；服务专用 Key 仅限对应服务。本教程需要核对 **Happy Horse** 的调用权限、余额和当前价格。
 3. 如果 **通用应用** 卡片上没有 Key，先点击 **创建 API Key**。然后点击图中 **①复制** 使用当前 Key；要给 Dify 单独创建一个 Key，点击 **②管理密钥**，再点右上角 **创建**。
 
@@ -32,7 +32,7 @@ Dify 只粘贴复制出的 Token 字符串，不加 `Bearer `、引号或截图�
 
 ## 3. 在 Dify 中保存凭据
 
-1. 进入 **Integrations → Tools → Tool Plugin → Happy Horse**。
+1. 进入 **Integrations → Tools → Tool Plugin → HappyHorse**。
 2. 点击 **API Key Authorization Configuration（API Key 授权配置）**。如果已有凭据，先点 **1 Authorization**，再进入配置。
 3. **Authorization Name（授权名称）**填写 `Ace Data Cloud`；**Ace Data Cloud Bearer Token** 填刚复制的 Key。
 4. 选择谁可以使用该凭据，点 **Save（保存）**。不要把 Key 放进提示词或导出的工作流。
