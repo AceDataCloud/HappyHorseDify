@@ -6,7 +6,13 @@
 
 ## 1. 安装插件
 
-在 Dify Marketplace 安装 [HappyHorse](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse)。若工作区允许本地安装，也可从 [GitHub Releases](https://github.com/AceDataCloud/HappyHorseDify/releases/latest) 下载 `.difypkg`，选择 **Plugins → Install Plugins → Local Package** 安装。 在 Marketplace 选择发布者 `acedatacloud`、插件 ID `happyhorse`。
+### 从 Dify Marketplace 安装
+
+在 Dify Marketplace 打开 [HappyHorse](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse)，选择 **Install（安装）** 和目标工作区。 在插件列表中按发布者 `acedatacloud` 和插件 ID `happyhorse` 找到该条目。
+
+### 本地安装
+
+若工作区允许安装本地包，从 [GitHub Releases](https://github.com/AceDataCloud/HappyHorseDify/releases/latest) 下载 `.difypkg`。在 Dify 选择 **Plugins → Install Plugins → Local Package**，上传下载的文件。
 
 插件需要能通过 HTTPS 访问 `api.acedata.cloud`。
 
