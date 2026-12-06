@@ -2,29 +2,27 @@
 
 # HappyHorse Dify 插件
 
-**HappyHorse** 是可独立安装的 Ace 服务集成，不代表 HappyHorse 官方账号或背书。插件免费，实际请求按 Ace 账号权限和当前价格计费。
+生成 HappyHorse 视频，也可使用支持的模型进行图生视频或参考素材编辑。**HappyHorse** 是可独立安装的 Ace 服务集成，不代表 HappyHorse 官方账号或背书。
 
-生成一段短视频并取得完成后的文件。
-
-[English](README.md) · [当前模型和价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen)
+[English](README.md) · [服务和价格](https://platform.acedata.cloud/services/9cd79226-f638-4979-9573-212328a65a31?utm_source=github&utm_medium=referral&utm_campaign=evergreen) · [下载工作流](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/main/docs/quickstart.dify.yml)
 
 ## 1. 安装插件
 
-在 Dify Marketplace 打开 [HappyHorse](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse)，点击 **Install（安装）**并选择工作区。在 Dify 中打开 **Integrations → Tools → Tool Plugin → HappyHorse**。
+在 Dify Marketplace 安装 [HappyHorse](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse)。若工作区允许本地安装，也可从 [GitHub Releases](https://github.com/AceDataCloud/HappyHorseDify/releases/latest) 下载 `.difypkg`，选择 **Plugins → Install Plugins → Local Package** 安装。 在 Marketplace 选择发布者 `acedatacloud`、插件 ID `happyhorse`。
 
-如果无法访问市场，请让 Dify 管理员检查安装权限和网络；插件需要能通过 HTTPS 连接 `api.acedata.cloud`。
+插件需要能通过 HTTPS 访问 `api.acedata.cloud`。
 
 ![Installed plugin in Dify](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/01-installed.png)
 
 ## 2. 获取能调用该服务的 API Key
 
 1. 登录 [Ace Data Cloud → 我的应用](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen)。
-2. 找到 **通用应用**。通用应用 Key 可用于账号有权使用的多个服务；服务专用 Key 仅限对应服务。本教程需要核对 **HappyHorse** 的调用权限、余额和当前价格。
+2. 找到 **通用应用**。若没有这个卡片，点击 **初始化通用应用**。通用应用 Key 可用于账号有权使用的多个服务；服务专用 Key 仅限对应服务。首次运行前，检查 **HappyHorse** 的调用权限、余额和当前价格。
 3. 如果 **通用应用** 卡片上没有 Key，先点击 **创建 API Key**。然后点击图中 **①复制** 使用当前 Key；要给 Dify 单独创建一个 Key，点击 **②管理密钥**，再点右上角 **创建**。
 
 ![复制已有Key或打开管理密钥](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/get-api-key-en.png)
 
-4. 为单独创建的 Key 填名称，例如 `Dify tutorial`，按需设置用量、过期时间和 API 限制，点击 **创建**，再从列表或应用页复制 Key。如果启用了 **Allowed APIs / 允许的 API**，应同时包含本例所需的生成和任务查询接口：`/happyhorse/tasks`, `/happyhorse/videos`。
+4. 为单独创建的 Key 填名称，例如 `Dify`，按需设置用量、过期时间和 API 限制，点击 **创建**，再从列表或应用页复制 Key。如果启用了 **Allowed APIs / 允许的 API**，应同时包含本例所需的生成和任务查询接口：`/happyhorse/tasks`, `/happyhorse/videos`。
 
 ![创建独立的Dify凭据](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/create-api-key-en.png)
 
@@ -113,7 +111,7 @@ A teal ceramic cube on a cream table, camera slowly moves around it, simple stud
 | 现象 | 处理方法 |
 |---|---|
 | 授权失败、401/403 | 重新复制完整 API Token，去掉 `Bearer `；检查服务权限、余额、过期时间和允许的 API。 |
-| 参数错误、400 | 核对示例中的模型、操作、分辨率和 JSON 格式，不要混用不同操作的字段。 |
+| 参数错误、400 | 将文生视频模型与 generate 搭配。图生视频或编辑使用对应的模型、操作与素材。 |
 | `pending` / 媒体列表为空 | 继续查原任务 ID，不重新生成。 |
 | 429 限流 | 稍后再试并降低并发；不要打开付费生成的自动重试。 |
 | 超时、5xx、任务失败 | 先看原任务与请求历史，再决定是否重提；联系支持只提供 task_id/trace_id，不提供 Key。 |
