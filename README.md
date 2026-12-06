@@ -1,16 +1,16 @@
-# Happy Horse for Dify: step-by-step guide
+# HappyHorse for Dify: step-by-step guide
+
+> **Version note:** This guide uses the current source package's display name. Older Marketplace versions and historical screenshots may show an earlier name. Check the publisher `acedatacloud` when installing.
 
 **HappyHorse** is the independently installable Ace integration, not an official HappyHorse account or endorsement. The plugin is free; service requests follow your Ace account permissions and current pricing.
 
-**Version 0.0.4 guide:** the explicit provider label, Marketplace `videos` category and in-product Applications link apply when this version is installed. Check the version in your workspace and the [Marketplace entry](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse); an older public or installed package may show the previous label. Existing screenshots are real historical interface captures, not screenshots of this metadata update.
-
 Generate a short video and retrieve its completed file. This guide takes you from your first API key to the result in a Dify Workflow. Screenshots use Dify CE 1.17.1 in English; later versions may move the same controls.
 
-[Read in Simplified Chinese](https://github.com/AceDataCloud/HappyHorseDify/blob/main/readme/README_zh_Hans.md) · [API and pricing](https://platform.acedata.cloud/models?utm_source=dify&utm_medium=referral&utm_campaign=evergreen&utm_content=happyhorsedify_readme_pricing)
+[Read in Simplified Chinese](https://github.com/AceDataCloud/HappyHorseDify/blob/main/readme/README_zh_Hans.md) · [API and pricing](https://platform.acedata.cloud/models?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
 
 ## 1. Install the correct plugin
 
-Open [Happy Horse by acedatacloud](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse) in Dify Marketplace. Check the author is **acedatacloud**, choose **Install**, and select your Dify workspace. In your Dify workspace, open **Integrations → Tools → Tool Plugin** and select **Happy Horse**. Its card should say **From Marketplace**.
+Open [HappyHorse by acedatacloud](https://marketplace.dify.ai/plugin/acedatacloud/happyhorse) in Dify Marketplace. Check the author is **acedatacloud**, choose **Install**, and select your Dify workspace. In your Dify workspace, open **Integrations → Tools → Tool Plugin** and select **HappyHorse**. Its card should say **From Marketplace**.
 
 If your Dify server cannot open Marketplace, ask its administrator to enable outbound access and plugin installation. The plugin needs HTTPS to `api.acedata.cloud`.
 
@@ -18,7 +18,7 @@ If your Dify server cannot open Marketplace, ask its administrator to enable out
 
 ## 2. Get an API key with the correct access
 
-1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen&utm_content=happyhorsedify_readme_api_key).
+1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen).
 2. Find **General application**. Its API key can access multiple services your account is entitled to use. A service-specific key is limited to that service. For this tutorial, check **Happy Horse** access and current pricing/balance before generating.
 3. If the **General application** card shows no key, select **Create API Key** first. Then click the copy icon marked **1** below to reuse the selected key. To create a separate Dify key, click **Manage Keys** marked **2**, then **Create**.
 
@@ -32,7 +32,7 @@ Copy only the token string. Do not add `Bearer `, quotation marks, or the screen
 
 ## 3. Authorize Happy Horse in Dify
 
-1. Open **Integrations → Tools → Tool Plugin → Happy Horse**.
+1. Open **Integrations → Tools → Tool Plugin → HappyHorse**.
 2. Click **API Key Authorization Configuration**. If an authorization already exists, click **1 Authorization** first, then the configuration button.
 3. Enter an **Authorization Name**, such as `Ace Data Cloud`, and paste the copied token into **Ace Data Cloud Bearer Token**.
 4. Choose who may use the credential and click **Save**. Never put a key in a prompt or workflow export.
