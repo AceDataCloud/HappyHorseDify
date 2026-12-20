@@ -556,6 +556,13 @@ def finalize_payload(
         }[action]
         if any(not body.get(k) for k in required):
             raise ValueError("Missing action inputs: " + ", ".join(required))
+        reference_images = body.get("image_urls", [])
+        # Non-array values are handled by the request schema below.
+        if isinstance(reference_images, list):
+            if action == "reference_to_video" and len(reference_images) > 9:
+                raise ValueError("Reference-to-video accepts 1–9 reference images.")
+            if action == "video_edit" and len(reference_images) > 5:
+                raise ValueError("Video editing accepts up to 5 reference images.")
         if action in ["image_to_video", "video_edit"]:
             body.pop("ratio", None)
         if action == "video_edit":

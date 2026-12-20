@@ -6,7 +6,7 @@ Generate HappyHorse videos and use supported models for image input and referenc
 
 [Simplified Chinese](README_zh_Hans.md) · [Service and pricing](https://platform.acedata.cloud/services/9cd79226-f638-4979-9573-212328a65a31?utm_source=github&utm_medium=referral&utm_campaign=evergreen)
 
-> **Generate your first video.** Install the plugin and configure your Ace API key. [Import the example workflow](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/v0.1.3/docs/quickstart.dify.yml) in Studio, select your credential, and choose **Test Run**. Open the video link in `media_urls`. If the task is pending, look up the original `task_id`.
+> **Generate your first video.** Install the plugin and configure your Ace API key. [Import the example workflow](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/v0.1.6/docs/quickstart.dify.yml) in Studio, select your credential, and choose **Test Run**. Open the video link in `media_urls`. If the task is pending, look up the original `task_id`.
 
 ## 1. Install
 
@@ -47,13 +47,13 @@ Copy only the token string. Do not add `Bearer `, quotation marks, or the screen
 
 Open **Studio → Create → Create from Blank → Workflow**, name it, and create this path by dragging from each node's right connector to the next node:
 
-**Start → Happy Horse Generate → Happy Horse Retrieve Task → Output**.
+**Start → HappyHorse Generate → HappyHorse Retrieve Task → Output**.
 
-Use the **+** button to add a **Tool**, select this plugin, and choose the exact action above. Rename the generation node **Happy Horse** and the query node **Retrieve completed task** to match the screenshots. Leave Start inputs empty for this fixed first example. Keep **Retry on Failure** off on the generation node.
+Use the **+** button to add a **Tool**, select this plugin, and choose the exact action above. Name the generation node **HappyHorse** and the query node **Retrieve completed task** so you can select their outputs by name. Leave Start inputs empty for this fixed first example. Keep **Retry on Failure** off on the generation node.
 
 ![Workflow connections](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/03-workflow.png)
 
-Select **Happy Horse Generate** and set these fields. Leave unmentioned optional fields empty.
+Select **HappyHorse Generate** and set these fields. Leave unmentioned optional fields empty.
 
 | Dify field | First-run value |
 |---|---|
@@ -70,13 +70,13 @@ Select **Happy Horse Generate** and set these fields. Leave unmentioned optional
 A teal ceramic cube on a cream table, camera slowly moves around it, simple studio lighting, no text.
 ```
 
-Use **Action** `generate` with the text-to-video model shown. Image-to-video, references and editing need their matching action/model and image/video inputs. Duration is seconds.
+Use **Action** `generate` for the text-to-video example. For a first-frame image choose `image_to_video` and supply **Image URL**. For `reference_to_video`, enter 1–9 image URLs in **Reference Image URLs**. A `video_edit` request takes a source **Video URL** and up to five optional reference images. Leave **Model** empty to use the default for the selected action.
 
 ![Fill the generation or search parameters](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/03-configure.png)
 
 ## 5. Wait for the same task and map the result
 
-Select **Happy Horse Retrieve Task**. In **Task ID**, click the variable picker (or type `/`) and choose **Happy Horse → task_id**. It must be the output variable from the generation node, not its name typed as plain text. Set **Wait up to seconds** to `240`; leave Trace ID empty for this example.
+Select **HappyHorse Retrieve Task**. In **Task ID**, click the variable picker (or type `/`) and choose **HappyHorse → task_id**. Bind the generation node’s task ID output and set **Wait up to seconds** to `240`.
 
 ![Task ID variable binding](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/04-task-id.png)
 
@@ -92,7 +92,7 @@ Select **Output**, click **+** to add output fields, and choose the variables be
 
 ![Map the query outputs](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/05-output.png)
 
-Click **Test Run → Start Run**. Generation may finish before the bounded wait expires; otherwise `status=pending` is normal. **Do not rerun the whole workflow while it is pending**, because that submits a new generation. Copy its task ID and create a separate **Start → Happy Horse Retrieve Task → Output** workflow with that ID and a wait of 0 or 240. Query the same ID until `status=succeeded` and `success=true`; then open the links in `media_urls`. A green Dify workflow alone is not proof that the service task finished.
+Click **Test Run → Start Run**. Generation may finish before the bounded wait expires; otherwise `status=pending` is normal. **Do not rerun the whole workflow while it is pending**, because that submits a new generation. Copy its task ID and create a separate **Start → HappyHorse Retrieve Task → Output** workflow with that ID and a wait of 0 or 240. Query the same ID until `status=succeeded` and `success=true`; then open the links in `media_urls`. A green Dify workflow alone is not proof that the service task finished.
 
 ## 6. Check the expected output
 

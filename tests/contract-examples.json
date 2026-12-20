@@ -71,5 +71,16 @@
       ]
     },
     "read_only": true
+  },
+  {
+    "name": "video-edit-rejects-non-array-references",
+    "tool": "happyhorse_generate_video",
+    "inputs": {
+      "action": "video_edit",
+      "prompt": "A paper boat",
+      "video_url": "https://example.org/clip.mp4",
+      "image_urls": "3"
+    },
+    "error": true
   }
 ]

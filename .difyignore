@@ -11,3 +11,7 @@ __pycache__/
 tests/
 pyproject.toml
 docs/
+.difyignore
+.gitignore
+CAPABILITIES.md
+_assets/tutorial/
