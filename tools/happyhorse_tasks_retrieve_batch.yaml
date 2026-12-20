@@ -2,8 +2,8 @@ identity:
   name: happyhorse_tasks_retrieve_batch
   author: acedatacloud
   label:
-    en_US: Happy Horse Retrieve Tasks
-    zh_Hans: Happy Horse 批量查询任务
+    en_US: HappyHorse Retrieve Tasks
+    zh_Hans: HappyHorse 批量查询任务
 description:
   human:
     en_US: Retrieve existing tasks by ID without repeating generation.

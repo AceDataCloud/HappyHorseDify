@@ -89,7 +89,7 @@ workflow:
           retry_enabled: false
           retry_interval: 1000
         selected: false
-        title: Happy Horse
+        title: HappyHorse
         tool_configurations:
           action:
             type: constant
@@ -109,7 +109,7 @@ workflow:
           watermark:
             type: constant
             value: false
-        tool_label: Happy Horse Generate
+        tool_label: HappyHorse Generate
         tool_name: happyhorse_generate_video
         tool_node_version: '2'
         tool_parameters:
@@ -150,7 +150,7 @@ workflow:
           wait_seconds:
             type: constant
             value: 240
-        tool_label: Happy Horse Retrieve Task
+        tool_label: HappyHorse Retrieve Task
         tool_name: happyhorse_task_retrieve
         tool_node_version: '2'
         tool_parameters: {}

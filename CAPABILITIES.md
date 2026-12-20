@@ -1,4 +1,4 @@
-# Happy Horse capability mapping
+# HappyHorse capability mapping
 
 Compared with [MCPs at f0eed10abf31](https://github.com/AceDataCloud/MCPs/tree/f0eed10abf310824cb4c33d4944c63d3654ac95b/happyhorse) and the public API contract at PlatformBackend `fa94598267a82545fb1afed6ee26bafd6cbb9ca7`.
 

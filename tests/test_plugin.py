@@ -248,6 +248,32 @@ def test_actual_tool_returns_compatible_variables_and_terminal_media(monkeypatch
     assert len([m for m in messages if m.type.value in ["image", "link"]]) == int(complete)
 
 
+@pytest.mark.parametrize(
+    ("action", "count", "valid"),
+    [
+        ("reference_to_video", 0, False),
+        ("reference_to_video", 1, True),
+        ("reference_to_video", 9, True),
+        ("reference_to_video", 10, False),
+        ("video_edit", 0, True),
+        ("video_edit", 5, True),
+        ("video_edit", 6, False),
+    ],
+)
+def test_reference_image_limits(action, count, valid):
+    urls = [f"https://example.org/ref-{i}.png" for i in range(count)]
+    params = {"action": action, "prompt": "A paper boat", "image_urls": json.dumps(urls)}
+    if action == "video_edit":
+        params["video_url"] = "https://example.org/clip.mp4"
+    client = Client("test-token")
+    if not valid:
+        with pytest.raises(ValueError):
+            client.prepare("happyhorse_generate_video", params)
+        return
+    _, _, body, *_ = client.prepare("happyhorse_generate_video", params)
+    assert body["image_urls"] == urls
+
+
 CASES = json.loads(Path("tests/contract-examples.json").read_text())
 
 

@@ -4,7 +4,7 @@
 
 [English](https://github.com/AceDataCloud/HappyHorseDify/blob/main/README.md) · [服务和价格](https://platform.acedata.cloud/services/9cd79226-f638-4979-9573-212328a65a31?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
 
-> **第一次生成视频**：安装插件并配置 Ace API Key，在 Studio [导入示例工作流](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/v0.1.3/docs/quickstart.dify.yml)，选择凭据并点击 **Test Run**。打开 `media_urls` 里的视频链接。任务进行中时，用原 `task_id` 查询。
+> **第一次生成视频**：安装插件并配置 Ace API Key，在 Studio [导入示例工作流](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/v0.1.6/docs/quickstart.dify.yml)，选择凭据并点击 **Test Run**。打开 `media_urls` 里的视频链接。任务进行中时，用原 `task_id` 查询。
 
 ## 1. 安装插件
 
@@ -45,9 +45,9 @@ Dify 只粘贴复制出的 Token 字符串，不加 `Bearer `、引号或截图�
 
 打开 **Studio（工作室）→ Create from Blank（从空白创建）→ Workflow（工作流）**，输入名称。点击节点旁的 **+** 添加 Tool，在本插件下选择准确的工具名称。按顺序拖动节点右侧连接点：
 
-**Start → Happy Horse Generate（Happy Horse 生成） → Happy Horse Retrieve Task（查询任务） → Output**。
+**Start → HappyHorse Generate（HappyHorse 生成） → HappyHorse Retrieve Task（查询任务） → Output**。
 
-把生成节点重命名为 **Happy Horse**，查询节点命名为 **Retrieve completed task**，便于对照截图。首跑先用固定参数，Start 不用加输入。生成节点的 **Retry on Failure（失败重试）**保持关闭。
+把生成节点命名为 **HappyHorse**，查询节点命名为 **Retrieve completed task**，以便按名称引用输出。首跑先用固定参数，Start 不用加输入。生成节点的 **Retry on Failure（失败重试）**保持关闭。
 
 ![节点连线总览](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/03-workflow.png)
 
@@ -68,13 +68,13 @@ Dify 只粘贴复制出的 Token 字符串，不加 `Bearer `、引号或截图�
 A teal ceramic cube on a cream table, camera slowly moves around it, simple studio lighting, no text.
 ```
 
-本例是文生视频：操作选择 `generate`，模型也要选择对应文生视频模型。图生、参考和编辑操作需要匹配的模型及图片/视频输入。时长单位是秒。
+本例为文生视频，操作选 `generate`。以图片作为首帧时，选择 `image_to_video` 并填写图片链接。使用 `reference_to_video` 时，在图片链接列表中填入 1–9 张参考图。使用 `video_edit` 时填写源视频链接，另可附最多 5 张参考图。模型留空会采用对应操作的默认型号。
 
 ![填写实际参数](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/03-configure.png)
 
 ## 5. 绑定同一个任务并等待结果
 
-选中 **Happy Horse Retrieve Task**。在 **Task ID（任务 ID）**框点击变量选择器（或输入 `/`），选择 **Happy Horse → task_id**。必须选生成节点的输出变量，不能把变量名称作为普通文字输入。**Wait up to seconds（最长等待秒数）**填 `240`，本例 Trace ID 留空。
+选中 **HappyHorse Retrieve Task**。在 **Task ID（任务 ID）**框点击变量选择器（或输入 `/`），选择 **HappyHorse → task_id**。绑定生成节点的任务 ID 输出变量，并将**最长等待秒数**设为 `240`。
 
 ![选择生成节点的task_id变量](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/04-task-id.png)
 
@@ -90,7 +90,7 @@ A teal ceramic cube on a cream table, camera slowly moves around it, simple stud
 
 ![输出变量映射](https://raw.githubusercontent.com/AceDataCloud/HappyHorseDify/8ea11984ed6227a8c5f53b7431e646bbb61a1cc1/_assets/tutorial/05-output.png)
 
-点击 **Test Run → Start Run**。如果 240 秒内未生成完，返回 `status=pending` 是正常情况。**不要重跑整个工作流**，否则会再次提交生成。复制已有 task_id，另建 **Start → Happy Horse Retrieve Task → Output**，Task ID 填原来的值，等待填 0 或 240；只查询这个任务，直到 `status=succeeded` 且 `success=true`，再打开 `media_urls` 中的链接。Dify 流程绿色成功不等于服务任务已经完成。
+点击 **Test Run → Start Run**。如果 240 秒内未生成完，返回 `status=pending` 是正常情况。**不要重跑整个工作流**，否则会再次提交生成。复制已有 task_id，另建 **Start → HappyHorse Retrieve Task → Output**，Task ID 填原来的值，等待填 0 或 240；只查询这个任务，直到 `status=succeeded` 且 `success=true`，再打开 `media_urls` 中的链接。Dify 流程绿色成功不等于服务任务已经完成。
 
 ## 6. 检查预期输出
 

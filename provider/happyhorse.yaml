@@ -7,8 +7,8 @@ identity:
     ja_JP: HappyHorse
     pt_BR: HappyHorse
   description:
-    en_US: Use the Ace Data Cloud Happy Horse APIs in Dify workflows.
-    zh_Hans: 在 Dify 工作流中使用 Ace Data Cloud Happy Horse API。
+    en_US: Use the Ace Data Cloud HappyHorse APIs in Dify workflows.
+    zh_Hans: 在 Dify 工作流中使用 Ace Data Cloud HappyHorse API。
   icon: icon.png
   icon_dark: icon.png
   tags:

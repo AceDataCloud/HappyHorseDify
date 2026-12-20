@@ -2,8 +2,8 @@ identity:
   name: happyhorse_task_retrieve
   author: acedatacloud
   label:
-    en_US: Happy Horse Retrieve Task
-    zh_Hans: Happy Horse 查询任务
+    en_US: HappyHorse Retrieve Task
+    zh_Hans: HappyHorse 查询任务
 description:
   human:
     en_US: Retrieve one task, optionally waiting up to 240 seconds.
